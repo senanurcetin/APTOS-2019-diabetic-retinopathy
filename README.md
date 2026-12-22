@@ -16,7 +16,8 @@ independent prediction audits and a static NEXUS evidence explorer.
 **[Research explorer](https://senanurcetin.github.io/APTOS-2019-diabetic-retinopathy/)** ·
 [Results](RESULTS.md) · [Scientific assessment](docs/SCIENTIFIC_REVIEW.md) ·
 [Kaggle notebook](https://www.kaggle.com/code/senanuretin/aptos-three-predictions-i-wrote-before-the-data) ·
-[Documentation](docs/README.md)
+[Documentation](docs/README.md) ·
+[Case study](https://senanur-cetin.vercel.app/projects/aptos-2019-diabetic-retinopathy)
 
 ## Evidence at a glance
 
@@ -100,6 +101,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for checks and evidence requirements, and
 Datasets and model artifacts have separate terms; see [NOTICE](NOTICE) and the
 [model card](serving/MODEL_CARD.md).
 
-Developed by **Senanur Çetin**. Initial project scaffolding and the first Colab
+Developed by **[Senanur Çetin](https://senanur-cetin.vercel.app/)**. Initial project scaffolding and the first Colab
 notebook were contributed by **Ceren Kocabaş** and **Ruveyda Karakoyun**.
 Citation metadata is provided in [CITATION.cff](CITATION.cff).
