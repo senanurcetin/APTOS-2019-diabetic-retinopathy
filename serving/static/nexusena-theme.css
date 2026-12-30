@@ -1,4 +1,4 @@
-/* NEXUS Identity 2.0 — APTOS Research surface. Source assets: Google Drive / Logo / NEXUS_Identity_2_0. */
+/* NEXUSENA Identity 2.0 — APTOS Research surface. Source assets: Google Drive / Logo / NEXUSENA_Identity_2_0. */
 :root{
   --bg:#0b0f19; --bg-2:#0b1423; --panel:#101b2c; --panel-2:#162239;
   --line:#24354f; --line-2:#385378;
@@ -16,8 +16,8 @@ a{color:#70dafa}
 .grid-bg{opacity:.27}
 nav{background:rgba(11,15,25,.84);border-bottom:1px solid #2b3e5b}
 nav .wrap{height:72px}
-.nexus-brand{gap:15px;flex-shrink:0;letter-spacing:0}
-.nexus-brand img{display:block;width:125px;height:40px;object-fit:contain}
+.nexusena-brand{gap:15px;flex-shrink:0;letter-spacing:0}
+.nexusena-brand img{display:block;width:125px;height:40px;object-fit:contain}
 .brand-product{border-left:1px solid #40516b;padding-left:14px;line-height:1.15;color:#a7b6cb;font:500 11px/1.35 var(--mono);letter-spacing:.075em}
 .brand-product strong{display:block;color:#edf4ff;letter-spacing:.11em;font-weight:600}
 .hero{padding-top:80px}
@@ -37,5 +37,5 @@ h1 .accent{background:linear-gradient(100deg,#00e0ff 0%,#4ea8ff 39%,#8f9bff 73%,
 .clinical-alert p b{color:#fff}
 .clinical-alert a{margin-left:auto;white-space:nowrap;font:500 12px var(--mono);align-self:center}
 @media(max-width:900px){.clinical-alert{flex-wrap:wrap}.clinical-alert a{margin-left:47px}.hero{padding-top:46px}}
-@media(max-width:640px){nav .wrap{gap:8px;height:65px}.navlinks{gap:10px;font-size:12px}.nexus-brand{gap:7px}.nexus-brand img{width:83px;height:32px}.brand-product{padding-left:7px;font-size:8px}.clinical-alert{padding:16px;gap:10px}.clinical-alert a{margin-left:40px}}
+@media(max-width:640px){nav .wrap{gap:8px;height:65px}.navlinks{gap:10px;font-size:12px}.nexusena-brand{gap:7px}.nexusena-brand img{width:83px;height:32px}.brand-product{padding-left:7px;font-size:8px}.clinical-alert{padding:16px;gap:10px}.clinical-alert a{margin-left:40px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important}}

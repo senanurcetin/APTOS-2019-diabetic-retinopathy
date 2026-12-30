@@ -1,4 +1,4 @@
-# Scientific assessment — APTOS / NEXUS
+# Scientific assessment — APTOS / NEXUSENA
 
 Assessment dates: **25–26 October 2026**. This is a repository-based methodological
 audit by the development assistant, not independent peer review or a clinical
@@ -236,7 +236,7 @@ completion is recorded separately in the [launch manifest](../reports/research/m
 
 Final publication checks on 26 October passed: 438 tests, 71.92% coverage,
 319 pure tests on each of Python 3.10–3.12, exact source-cell readback and
-completed execution of public Kaggle v10, and live NEXUS asset parity.
+completed execution of public Kaggle v10, and live NEXUSENA asset parity.
 See the [completion record](../reports/research/messidor2_v2_completion.json)
 and [Kaggle execution evidence](../reports/research/kaggle_publication_v10.json).
 These engineering checks do not remove the scientific limitations above.

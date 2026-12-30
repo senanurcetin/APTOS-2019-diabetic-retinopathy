@@ -25,7 +25,7 @@
       "index.html",
       "research.css",
       "research.js",
-      "nexus-logo.svg"
+      "nexusena-logo.svg"
     ],
     "generated_evidence_check": "PASS; checked against committed audit bytes (LF)",
     "node_vm_rendering_and_cohort_switch": "PASS",

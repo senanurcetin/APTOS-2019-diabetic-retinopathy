@@ -94,7 +94,7 @@ GET  /health        service health
 
 Fold spread is the standard deviation of model scores, not calibrated confidence.
 The [reproduction guide](../docs/REPRODUCIBILITY.md) describes optional local
-serving. The static [NEXUS explorer](https://senanurcetin.github.io/APTOS-2019-diabetic-retinopathy/)
+serving. The static [NEXUSENA explorer](https://senanurcetin.github.io/APTOS-2019-diabetic-retinopathy/)
 needs no model or uploads. Do not send identifiable retinal images to a public
 demonstration. Code licensing does not grant rights to the underlying datasets;
 see [NOTICE](../NOTICE).

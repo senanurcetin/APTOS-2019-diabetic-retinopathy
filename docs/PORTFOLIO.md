@@ -1,4 +1,4 @@
-# NEXUS research explorer
+# NEXUSENA research explorer
 
 **[Published explorer](https://senanurcetin.github.io/APTOS-2019-diabetic-retinopathy/)**
 
@@ -42,24 +42,24 @@ Pages publishes only the explorer, CSS/JavaScript and identity assets. The
 inference illustration remains separate. Pages serves the explorer as
 `index.html`; locally the file is `research.html`.
 
-## Official NEXUS identity
+## Official NEXUSENA identity
 
 The SVG wordmark and X/favicon come from Drive's approved
-[`Logo/NEXUS_Identity_2_0` folder](https://drive.google.com/drive/folders/1rU3QCrdwCdHB0tYVLIq0W6aPqpj3iOsY).
-They were checked against the originals on 23 October 2026. The source assets
-are `serving/static/nexus-logo.svg` and `serving/static/nexus-x.svg`.
+[`Logo/NEXUSENA_Identity_2_0` folder](https://drive.google.com/drive/folders/1EYt0-f3k2uc-I23QbgDzJRD8PTNKJjyy).
+They were updated from that folder on 30 December 2026. The source assets
+are `serving/static/nexusena-logo.svg` and `serving/static/nexusena-x.svg`.
 
 | Asset | Recorded Git blob object ID |
 |---|---|
-| Wordmark | `7913f5155f6620ed771a602db409cf428a347c94` |
-| X mark | `5872cf6339bc31f4c11f2699779a9f3e582f9d64` |
+| Wordmark | `7ae2cd32b27b808b4bf29120760a861ed0c5648a` |
+| X mark | `92c7403d044629bc2a85426e26203cb1daa1c4e9` |
 
 The palette uses midnight `#0B0F19`, deep blue `#061524`, cyan `#00E0FF`,
 blue `#4EA8FF`, lavender `#8F9BFF`, violet `#6E55C6` and slate `#B9C5CE`.
 The evidence and GPU notebooks embed the official wordmark as an SVG attachment
 for offline portability. Styling does not alter numerical source evidence.
 
-The separate inference page uses `nexus-theme.css`; the explorer uses
+The separate inference page uses `nexusena-theme.css`; the explorer uses
 `research.css`. The [Figma brand source](https://www.figma.com/design/oA9wyvurYfypG4onVoa4pS)
 is a design reference, not a runtime dependency.
 

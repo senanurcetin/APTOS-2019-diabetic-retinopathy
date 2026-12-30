@@ -1,4 +1,4 @@
-# Open research workflow — NEXUS / APTOS 2019
+# Open research workflow — NEXUSENA / APTOS 2019
 
 **Scope: academic and open-source research, not productization.** This repo
 remains public under its existing MIT code license. No paid features, customer

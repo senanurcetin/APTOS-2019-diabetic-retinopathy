@@ -1,4 +1,4 @@
-"""NEXUS Identity 2.0 branding is the exact source SVG, not a substitute.
+"""NEXUSENA Identity 2.0 branding is the exact source SVG, not a substitute.
 
 These are pure structural contracts; no Kaggle account, images, GPU or browser.
 """
@@ -11,8 +11,8 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 NOTEBOOKS = ("research_evidence.ipynb", "ordinal_experiment_matrix.ipynb")
-SOURCE = ROOT / "serving" / "static" / "nexus-logo.svg"
-X_MARK = ROOT / "serving" / "static" / "nexus-x.svg"
+SOURCE = ROOT / "serving" / "static" / "nexusena-logo.svg"
+X_MARK = ROOT / "serving" / "static" / "nexusena-x.svg"
 
 
 def _git_blob_sha(payload: bytes) -> str:
@@ -25,18 +25,18 @@ def test_official_wordmark_attached_to_portable_notebook(name):
     notebook = json.loads((ROOT / "notebooks" / name).read_text(encoding="utf-8"))
     first = notebook["cells"][0]
     assert first["cell_type"] == "markdown"
-    assert "attachment:nexus-official-logo.svg" in "".join(first["source"])
-    encoded = first["attachments"]["nexus-official-logo.svg"]["image/svg+xml"]
+    assert "attachment:nexusena-official-logo.svg" in "".join(first["source"])
+    encoded = first["attachments"]["nexusena-official-logo.svg"]["image/svg+xml"]
     assert base64.b64decode(encoded, validate=True) == SOURCE.read_bytes()
-    assert notebook["metadata"]["nexus_identity"]["scope"] == "research_only"
+    assert notebook["metadata"]["nexusena_identity"]["scope"] == "research_only"
     assert all(cell["execution_count"] is None and not cell["outputs"]
                for cell in notebook["cells"] if cell["cell_type"] == "code")
 
 
 @pytest.mark.pure
 def test_official_drive_wordmark_and_icon_object_hashes():
-    assert _git_blob_sha(SOURCE.read_bytes()) == "7913f5155f6620ed771a602db409cf428a347c94"
-    assert _git_blob_sha(X_MARK.read_bytes()) == "5872cf6339bc31f4c11f2699779a9f3e582f9d64"
+    assert _git_blob_sha(SOURCE.read_bytes()) == "7ae2cd32b27b808b4bf29120760a861ed0c5648a"
+    assert _git_blob_sha(X_MARK.read_bytes()) == "92c7403d044629bc2a85426e26203cb1daa1c4e9"
 
 
 @pytest.mark.pure
@@ -53,8 +53,8 @@ def test_evidence_plot_colors_are_source_identity_palette_only():
 @pytest.mark.pure
 def test_research_demo_loads_the_official_assets():
     page = (ROOT / "serving" / "static" / "index.html").read_text()
-    assert 'src="/static/nexus-logo.svg"' in page
-    assert 'href="/static/nexus-x.svg"' in page
-    assert 'href="/static/nexus-theme.css"' in page
+    assert 'src="/static/nexusena-logo.svg"' in page
+    assert 'href="/static/nexusena-x.svg"' in page
+    assert 'href="/static/nexusena-theme.css"' in page
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    assert 'src="serving/static/nexus-logo.svg"' in readme
+    assert 'src="serving/static/nexusena-logo.svg"' in readme
