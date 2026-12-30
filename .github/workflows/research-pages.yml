@@ -5,7 +5,7 @@ on:
     branches: [main]
     paths:
       - 'serving/static/research*'
-      - 'serving/static/nexus-*.svg'
+      - 'serving/static/nexusena-*.svg'
       - '.github/workflows/research-pages.yml'
   workflow_dispatch:
 
@@ -34,7 +34,7 @@ jobs:
           mkdir _site
           cp serving/static/research.html _site/index.html
           cp serving/static/research.html serving/static/research.css serving/static/research.js _site/
-          cp serving/static/nexus-logo.svg serving/static/nexus-x.svg _site/
+          cp serving/static/nexusena-logo.svg serving/static/nexusena-x.svg _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

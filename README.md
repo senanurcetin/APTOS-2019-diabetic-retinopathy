@@ -1,8 +1,8 @@
-<p><img src="serving/static/nexus-logo.svg" alt="NEXUS" width="270"></p>
+<p><img src="serving/static/nexusena-logo.svg" alt="NEXUSENA" width="270"></p>
 
 # APTOS: retinal grading under distribution shift
 
-**NEXUS Open Research · Noncommercial data science · English-first**
+**NEXUSENA Open Research · Noncommercial data science · English-first**
 
 [![tests](https://github.com/senanurcetin/APTOS-2019-diabetic-retinopathy/actions/workflows/tests.yml/badge.svg)](https://github.com/senanurcetin/APTOS-2019-diabetic-retinopathy/actions/workflows/tests.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -11,7 +11,7 @@ A reproducible investigation of whether an EfficientNet-B0 retinopathy grading
 model earns its internal score for transferable reasons. The project examines
 acquisition shortcuts, conflicting labels, preprocessing, external failure and
 sensitivity to grading targets. It includes completed training experiments,
-independent prediction audits and a static NEXUS evidence explorer.
+independent prediction audits and a static NEXUSENA evidence explorer.
 
 **[Research explorer](https://senanurcetin.github.io/APTOS-2019-diabetic-retinopathy/)** ·
 [Results](RESULTS.md) · [Scientific assessment](docs/SCIENTIFIC_REVIEW.md) ·
@@ -64,7 +64,7 @@ src/aptos/       Installable package: data, training, evaluation and reporting
 configs/        Experiment configuration
 scripts/        Packaging, acquisition and legacy CLI adapters
 notebooks/      Evidence notebooks, GPU experiment template and Kaggle source
-serving/        Static NEXUS explorer and separate inference illustration
+serving/        Static NEXUSENA explorer and separate inference illustration
 reports/        Committed aggregate evidence, tables, figures and audit records
 docs/           Documentation index, methods, runbooks and dated protocols
 tests/          Synthetic-data, integrity, training and serving contracts

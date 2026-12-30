@@ -14,7 +14,7 @@ runbooks when reproducing an experiment.
 | Methodological assessment and limitations | [Scientific review](SCIENTIFIC_REVIEW.md) |
 | Narrative explanation | [Research write-up](WRITEUP.md) |
 | Installation, data, training and audits | [Reproduction guide](REPRODUCIBILITY.md) |
-| NEXUS explorer, identity and static hosting | [Explorer guide](PORTFOLIO.md) |
+| NEXUSENA explorer, identity and static hosting | [Explorer guide](PORTFOLIO.md) |
 | Notebook roles and published source | [Notebook index](../notebooks/README.md) |
 
 ## Methods and operational runbooks

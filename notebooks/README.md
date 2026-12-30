@@ -27,11 +27,11 @@ Markdown and links to its separate audited artifacts; it is not retrained by the
 public CPU notebook. A future upload starts another execution and must be
 verified before being described as complete.
 
-## NEXUS identity
+## NEXUSENA identity
 
 The evidence and GPU notebooks embed the unmodified official SVG wordmark as a
 standard attachment for offline portability. The published notebook retains its
-NEXUS attachment. See [identity provenance](../docs/PORTFOLIO.md#official-nexus-identity)
+NEXUSENA attachment. See [identity provenance](../docs/PORTFOLIO.md#official-nexusena-identity)
 for source assets and colors. Chart styling does not change numeric evidence or
 establish clinical validity.
 

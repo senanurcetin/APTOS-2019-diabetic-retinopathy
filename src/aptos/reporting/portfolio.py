@@ -1,4 +1,4 @@
-"""Build the static NEXUS research explorer from validated committed reports."""
+"""Build the static NEXUSENA research explorer from validated committed reports."""
 from __future__ import annotations
 
 import argparse
